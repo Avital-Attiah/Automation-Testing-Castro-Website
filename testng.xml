@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Castro Automation Suite" verbose="1">
+
+    <test name="E2E Tests">
+        <classes>
+            <class name="com.castro.CartFlowTest"/>
+            <class name="com.castro.ContactUsTest"/>
+        </classes>
+    </test>
+
+</suite>
